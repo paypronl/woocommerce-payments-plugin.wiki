@@ -1,4 +1,4 @@
-### This step-by-step tutorial describes how to install Wordpress on Ubuntu 18.04 and configure the plugin.
+### This step-by-step tutorial describes how to install Wordpress 4.9.13 on Ubuntu 18.04 and configure the plugin.
 1. Install VirtualBox
 2. [Download](https://ubuntu.com/download/desktop) Ubuntu 18.04 iso
 3. Create new virtual machine using iso from previous step.

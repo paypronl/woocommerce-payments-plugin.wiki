@@ -1,4 +1,4 @@
-### This step-by-step tutorial describes how to install Wordpress 4.9.13 on Ubuntu 18.04 and configure the plugin.
+### This step-by-step tutorial describes how to install Wordpress 4.9.13 on Ubuntu 18.04 and configure the plugin.<br>If you need to install latest Wordpress (v 5.4 at the moment) please go to the bottom of this page.
 1. Install VirtualBox
 2. [Download](https://ubuntu.com/download/desktop) Ubuntu 18.04 iso
 3. Create new virtual machine using iso from previous step.
@@ -44,3 +44,8 @@ with<br>
 * During redirects in your browser address bar replace `localhost:3000` with `ngrok` URL
 * Check payments database table afterwards to verify you have new record.
 
+
+***
+
+
+For manual installation of latest Wordpress please use the following [guide](https://www.tecmint.com/install-wordpress-on-ubuntu-16-04-with-lamp/) . Actually you need **Step 4: Install WordPress CMS** and `wp-config.php` editing from **Step 5: Create WordPress Database**
